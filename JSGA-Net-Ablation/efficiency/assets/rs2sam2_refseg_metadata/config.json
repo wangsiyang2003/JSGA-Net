@@ -1,0 +1,16 @@
+{
+  "architectures": [
+    "EvfSamModel"
+  ],
+  "bos_token_id": 0,
+  "eos_token_id": 2,
+  "hidden_size": 1024,
+  "mm_extractor_scale": "large",
+  "model_type": "evf",
+  "out_dim": 256,
+  "pad_token_id": 3,
+  "sam_scale": "huge",
+  "tie_word_embeddings": false,
+  "torch_dtype": "float32",
+  "transformers_version": "4.41.0"
+}

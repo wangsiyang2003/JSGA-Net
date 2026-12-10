@@ -1,0 +1,11 @@
+{
+  "rs2sam2_refseg_metadata": {
+    "repository": "https://huggingface.co/ReeF2025/RS2-SAM2",
+    "revision": "2e56b927abe900c50e42516e9aae80a61b66962c",
+    "subfolder": "refseg"
+  },
+  "siglip2_metadata": {
+    "repository": "https://huggingface.co/google/siglip2-so400m-patch16-512",
+    "revision": "ceea1cba8130d8271436da4828633198c176a775"
+  }
+}

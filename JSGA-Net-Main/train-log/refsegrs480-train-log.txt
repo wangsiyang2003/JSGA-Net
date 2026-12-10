@@ -1,0 +1,771 @@
+==================== Start Training ====================
+--- Epoch: 0 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 38.90
+Overall IoU: 51.18
+Prec@0.5: 45.01  Prec@0.6: 22.27  Prec@0.7: 7.66  Prec@0.8: 1.86  Prec@0.9: 0.00  
+[EMA Model Results]
+Final results:
+Mean IoU: 2.03
+Overall IoU: 1.18
+Prec@0.5: 0.00  Prec@0.6: 0.00  Prec@0.7: 0.00  Prec@0.8: 0.00  Prec@0.9: 0.00  
+--- Epoch: 1 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 51.57
+Overall IoU: 56.82
+Prec@0.5: 64.27  Prec@0.6: 48.03  Prec@0.7: 18.10  Prec@0.8: 3.94  Prec@0.9: 0.23  
+[EMA Model Results]
+Final results:
+Mean IoU: 20.59
+Overall IoU: 34.85
+Prec@0.5: 8.12  Prec@0.6: 2.78  Prec@0.7: 0.23  Prec@0.8: 0.23  Prec@0.9: 0.00  
+--- Epoch: 2 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 60.06
+Overall IoU: 67.67
+Prec@0.5: 76.57  Prec@0.6: 64.50  Prec@0.7: 36.89  Prec@0.8: 14.15  Prec@0.9: 3.02  
+[EMA Model Results]
+Final results:
+Mean IoU: 44.21
+Overall IoU: 56.77
+Prec@0.5: 46.64  Prec@0.6: 25.06  Prec@0.7: 9.98  Prec@0.8: 3.02  Prec@0.9: 0.23  
+--- Epoch: 3 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 65.21
+Overall IoU: 71.19
+Prec@0.5: 86.08  Prec@0.6: 70.77  Prec@0.7: 45.71  Prec@0.8: 20.42  Prec@0.9: 2.78  
+[EMA Model Results]
+Final results:
+Mean IoU: 54.42
+Overall IoU: 64.26
+Prec@0.5: 69.14  Prec@0.6: 49.42  Prec@0.7: 21.11  Prec@0.8: 8.12  Prec@0.9: 2.55  
+--- Epoch: 4 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 69.38
+Overall IoU: 72.77
+Prec@0.5: 86.31  Prec@0.6: 80.28  Prec@0.7: 64.27  Prec@0.8: 28.07  Prec@0.9: 5.57  
+[EMA Model Results]
+Final results:
+Mean IoU: 61.68
+Overall IoU: 69.32
+Prec@0.5: 79.35  Prec@0.6: 69.84  Prec@0.7: 39.68  Prec@0.8: 12.76  Prec@0.9: 3.25  
+--- Epoch: 5 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 74.83
+Overall IoU: 78.64
+Prec@0.5: 93.27  Prec@0.6: 87.70  Prec@0.7: 76.80  Prec@0.8: 42.00  Prec@0.9: 8.35  
+[EMA Model Results]
+Final results:
+Mean IoU: 66.94
+Overall IoU: 73.43
+Prec@0.5: 84.69  Prec@0.6: 80.51  Prec@0.7: 57.77  Prec@0.8: 19.03  Prec@0.9: 3.48  
+--- Epoch: 6 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 76.36
+Overall IoU: 80.06
+Prec@0.5: 90.72  Prec@0.6: 87.94  Prec@0.7: 81.21  Prec@0.8: 57.54  Prec@0.9: 12.99  
+[EMA Model Results]
+Final results:
+Mean IoU: 71.12
+Overall IoU: 76.51
+Prec@0.5: 88.86  Prec@0.6: 83.99  Prec@0.7: 70.53  Prec@0.8: 29.93  Prec@0.9: 4.41  
+--- Epoch: 7 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 79.16
+Overall IoU: 81.31
+Prec@0.5: 93.74  Prec@0.6: 90.49  Prec@0.7: 84.22  Prec@0.8: 64.50  Prec@0.9: 18.10  
+[EMA Model Results]
+Final results:
+Mean IoU: 74.68
+Overall IoU: 78.60
+Prec@0.5: 92.34  Prec@0.6: 87.47  Prec@0.7: 78.19  Prec@0.8: 42.46  Prec@0.9: 7.19  
+--- Epoch: 8 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 80.60
+Overall IoU: 82.04
+Prec@0.5: 94.66  Prec@0.6: 91.88  Prec@0.7: 86.08  Prec@0.8: 71.69  Prec@0.9: 21.58  
+[EMA Model Results]
+Final results:
+Mean IoU: 77.35
+Overall IoU: 80.20
+Prec@0.5: 92.81  Prec@0.6: 89.56  Prec@0.7: 83.06  Prec@0.8: 55.92  Prec@0.9: 11.14  
+--- Epoch: 9 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 80.72
+Overall IoU: 82.74
+Prec@0.5: 94.43  Prec@0.6: 92.34  Prec@0.7: 84.92  Prec@0.8: 70.77  Prec@0.9: 21.35  
+[EMA Model Results]
+Final results:
+Mean IoU: 79.46
+Overall IoU: 81.69
+Prec@0.5: 93.74  Prec@0.6: 91.18  Prec@0.7: 85.85  Prec@0.8: 66.36  Prec@0.9: 17.87  
+--- Epoch: 10 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 83.35
+Overall IoU: 83.78
+Prec@0.5: 95.59  Prec@0.6: 93.97  Prec@0.7: 87.94  Prec@0.8: 80.51  Prec@0.9: 29.00  
+[EMA Model Results]
+Final results:
+Mean IoU: 81.10
+Overall IoU: 82.87
+Prec@0.5: 95.13  Prec@0.6: 92.11  Prec@0.7: 86.77  Prec@0.8: 72.62  Prec@0.9: 23.90  
+--- Epoch: 11 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 84.36
+Overall IoU: 84.86
+Prec@0.5: 95.13  Prec@0.6: 93.74  Prec@0.7: 89.79  Prec@0.8: 81.67  Prec@0.9: 37.12  
+[EMA Model Results]
+Final results:
+Mean IoU: 82.56
+Overall IoU: 83.85
+Prec@0.5: 95.59  Prec@0.6: 92.58  Prec@0.7: 87.94  Prec@0.8: 77.96  Prec@0.9: 27.61  
+--- Epoch: 12 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 84.59
+Overall IoU: 85.64
+Prec@0.5: 95.59  Prec@0.6: 93.27  Prec@0.7: 89.33  Prec@0.8: 81.44  Prec@0.9: 42.23  
+[EMA Model Results]
+Final results:
+Mean IoU: 83.63
+Overall IoU: 84.67
+Prec@0.5: 95.59  Prec@0.6: 93.04  Prec@0.7: 88.63  Prec@0.8: 80.97  Prec@0.9: 32.02  
+--- Epoch: 13 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 85.18
+Overall IoU: 85.95
+Prec@0.5: 95.59  Prec@0.6: 93.50  Prec@0.7: 90.49  Prec@0.8: 81.90  Prec@0.9: 48.03  
+[EMA Model Results]
+Final results:
+Mean IoU: 84.66
+Overall IoU: 85.46
+Prec@0.5: 95.82  Prec@0.6: 93.97  Prec@0.7: 90.49  Prec@0.8: 83.76  Prec@0.9: 37.35  
+--- Epoch: 14 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 85.91
+Overall IoU: 86.29
+Prec@0.5: 96.06  Prec@0.6: 94.43  Prec@0.7: 91.18  Prec@0.8: 84.69  Prec@0.9: 50.58  
+[EMA Model Results]
+Final results:
+Mean IoU: 85.59
+Overall IoU: 86.23
+Prec@0.5: 96.06  Prec@0.6: 93.97  Prec@0.7: 90.49  Prec@0.8: 84.69  Prec@0.9: 41.76  
+--- Epoch: 15 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 86.50
+Overall IoU: 87.28
+Prec@0.5: 95.82  Prec@0.6: 93.97  Prec@0.7: 91.88  Prec@0.8: 85.15  Prec@0.9: 57.54  
+[EMA Model Results]
+Final results:
+Mean IoU: 86.32
+Overall IoU: 86.72
+Prec@0.5: 96.06  Prec@0.6: 93.97  Prec@0.7: 90.72  Prec@0.8: 85.38  Prec@0.9: 50.58  
+--- Epoch: 16 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 86.09
+Overall IoU: 87.16
+Prec@0.5: 94.66  Prec@0.6: 93.27  Prec@0.7: 91.18  Prec@0.8: 84.69  Prec@0.9: 57.08  
+[EMA Model Results]
+Final results:
+Mean IoU: 86.96
+Overall IoU: 87.34
+Prec@0.5: 96.29  Prec@0.6: 93.97  Prec@0.7: 92.11  Prec@0.8: 86.77  Prec@0.9: 57.31  
+--- Epoch: 17 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 87.73
+Overall IoU: 88.14
+Prec@0.5: 96.52  Prec@0.6: 94.90  Prec@0.7: 93.27  Prec@0.8: 85.85  Prec@0.9: 64.97  
+[EMA Model Results]
+Final results:
+Mean IoU: 87.60
+Overall IoU: 87.90
+Prec@0.5: 96.52  Prec@0.6: 94.43  Prec@0.7: 92.58  Prec@0.8: 87.70  Prec@0.9: 62.65  
+--- Epoch: 18 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 87.89
+Overall IoU: 88.45
+Prec@0.5: 96.06  Prec@0.6: 94.20  Prec@0.7: 92.81  Prec@0.8: 87.24  Prec@0.9: 64.27  
+[EMA Model Results]
+Final results:
+Mean IoU: 88.05
+Overall IoU: 88.32
+Prec@0.5: 96.29  Prec@0.6: 94.90  Prec@0.7: 92.34  Prec@0.8: 87.94  Prec@0.9: 64.97  
+--- Epoch: 19 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 88.83
+Overall IoU: 89.19
+Prec@0.5: 96.75  Prec@0.6: 94.90  Prec@0.7: 93.27  Prec@0.8: 88.40  Prec@0.9: 68.68  
+[EMA Model Results]
+Final results:
+Mean IoU: 88.54
+Overall IoU: 88.74
+Prec@0.5: 96.75  Prec@0.6: 94.90  Prec@0.7: 92.81  Prec@0.8: 88.63  Prec@0.9: 66.36  
+--- Epoch: 20 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 89.01
+Overall IoU: 89.33
+Prec@0.5: 96.52  Prec@0.6: 94.90  Prec@0.7: 93.27  Prec@0.8: 89.33  Prec@0.9: 70.07  
+[EMA Model Results]
+Final results:
+Mean IoU: 89.07
+Overall IoU: 89.16
+Prec@0.5: 96.75  Prec@0.6: 95.36  Prec@0.7: 93.50  Prec@0.8: 89.10  Prec@0.9: 69.37  
+--- Epoch: 21 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 89.14
+Overall IoU: 89.39
+Prec@0.5: 96.98  Prec@0.6: 95.36  Prec@0.7: 92.58  Prec@0.8: 88.86  Prec@0.9: 73.32  
+[EMA Model Results]
+Final results:
+Mean IoU: 89.43
+Overall IoU: 89.48
+Prec@0.5: 96.75  Prec@0.6: 94.90  Prec@0.7: 93.50  Prec@0.8: 89.56  Prec@0.9: 72.39  
+--- Epoch: 22 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 89.16
+Overall IoU: 89.74
+Prec@0.5: 96.75  Prec@0.6: 96.06  Prec@0.7: 93.50  Prec@0.8: 88.63  Prec@0.9: 71.23  
+[EMA Model Results]
+Final results:
+Mean IoU: 89.80
+Overall IoU: 89.87
+Prec@0.5: 96.75  Prec@0.6: 95.36  Prec@0.7: 93.97  Prec@0.8: 90.02  Prec@0.9: 75.17  
+--- Epoch: 23 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 90.05
+Overall IoU: 90.20
+Prec@0.5: 96.98  Prec@0.6: 96.06  Prec@0.7: 94.20  Prec@0.8: 90.49  Prec@0.9: 76.80  
+[EMA Model Results]
+Final results:
+Mean IoU: 90.12
+Overall IoU: 90.19
+Prec@0.5: 96.75  Prec@0.6: 95.59  Prec@0.7: 94.20  Prec@0.8: 90.26  Prec@0.9: 76.57  
+--- Epoch: 24 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 90.11
+Overall IoU: 90.50
+Prec@0.5: 96.98  Prec@0.6: 95.59  Prec@0.7: 93.50  Prec@0.8: 90.72  Prec@0.9: 77.96  
+[EMA Model Results]
+Final results:
+Mean IoU: 90.50
+Overall IoU: 90.53
+Prec@0.5: 96.75  Prec@0.6: 95.82  Prec@0.7: 94.20  Prec@0.8: 90.72  Prec@0.9: 77.49  
+--- Epoch: 25 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 90.68
+Overall IoU: 90.91
+Prec@0.5: 97.22  Prec@0.6: 96.29  Prec@0.7: 94.20  Prec@0.8: 90.26  Prec@0.9: 80.28  
+[EMA Model Results]
+Final results:
+Mean IoU: 90.76
+Overall IoU: 90.80
+Prec@0.5: 96.98  Prec@0.6: 95.82  Prec@0.7: 94.20  Prec@0.8: 91.42  Prec@0.9: 79.12  
+--- Epoch: 26 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 90.92
+Overall IoU: 90.95
+Prec@0.5: 97.22  Prec@0.6: 96.06  Prec@0.7: 94.43  Prec@0.8: 92.11  Prec@0.9: 80.05  
+[EMA Model Results]
+Final results:
+Mean IoU: 91.04
+Overall IoU: 91.04
+Prec@0.5: 96.75  Prec@0.6: 95.82  Prec@0.7: 94.43  Prec@0.8: 92.34  Prec@0.9: 79.81  
+--- Epoch: 27 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 91.04
+Overall IoU: 91.23
+Prec@0.5: 96.98  Prec@0.6: 95.82  Prec@0.7: 93.74  Prec@0.8: 91.42  Prec@0.9: 79.58  
+[EMA Model Results]
+Final results:
+Mean IoU: 91.26
+Overall IoU: 91.25
+Prec@0.5: 97.22  Prec@0.6: 95.82  Prec@0.7: 94.20  Prec@0.8: 92.58  Prec@0.9: 80.51  
+--- Epoch: 28 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 90.94
+Overall IoU: 91.06
+Prec@0.5: 96.75  Prec@0.6: 95.13  Prec@0.7: 93.97  Prec@0.8: 92.11  Prec@0.9: 79.58  
+[EMA Model Results]
+Final results:
+Mean IoU: 91.49
+Overall IoU: 91.45
+Prec@0.5: 97.22  Prec@0.6: 95.82  Prec@0.7: 94.43  Prec@0.8: 92.58  Prec@0.9: 81.90  
+--- Epoch: 29 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 91.42
+Overall IoU: 91.54
+Prec@0.5: 96.98  Prec@0.6: 96.06  Prec@0.7: 94.20  Prec@0.8: 92.58  Prec@0.9: 82.83  
+[EMA Model Results]
+Final results:
+Mean IoU: 91.66
+Overall IoU: 91.59
+Prec@0.5: 97.22  Prec@0.6: 95.82  Prec@0.7: 94.43  Prec@0.8: 92.58  Prec@0.9: 82.83  
+--- Epoch: 30 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 91.35
+Overall IoU: 91.27
+Prec@0.5: 96.75  Prec@0.6: 96.06  Prec@0.7: 94.66  Prec@0.8: 92.34  Prec@0.9: 80.74  
+[EMA Model Results]
+Final results:
+Mean IoU: 91.80
+Overall IoU: 91.76
+Prec@0.5: 96.98  Prec@0.6: 96.06  Prec@0.7: 94.43  Prec@0.8: 92.81  Prec@0.9: 83.53  
+--- Epoch: 31 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 91.71
+Overall IoU: 91.86
+Prec@0.5: 96.98  Prec@0.6: 95.82  Prec@0.7: 94.43  Prec@0.8: 92.58  Prec@0.9: 82.60  
+[EMA Model Results]
+Final results:
+Mean IoU: 92.00
+Overall IoU: 91.91
+Prec@0.5: 97.22  Prec@0.6: 96.29  Prec@0.7: 94.43  Prec@0.8: 92.81  Prec@0.9: 83.99  
+--- Epoch: 32 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 91.80
+Overall IoU: 91.94
+Prec@0.5: 97.22  Prec@0.6: 96.06  Prec@0.7: 94.66  Prec@0.8: 92.34  Prec@0.9: 82.60  
+[EMA Model Results]
+Final results:
+Mean IoU: 92.12
+Overall IoU: 92.05
+Prec@0.5: 97.22  Prec@0.6: 96.29  Prec@0.7: 94.43  Prec@0.8: 93.50  Prec@0.9: 83.76  
+--- Epoch: 33 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 92.08
+Overall IoU: 92.13
+Prec@0.5: 97.22  Prec@0.6: 96.29  Prec@0.7: 94.66  Prec@0.8: 93.27  Prec@0.9: 84.92  
+[EMA Model Results]
+Final results:
+Mean IoU: 92.20
+Overall IoU: 92.16
+Prec@0.5: 97.22  Prec@0.6: 96.29  Prec@0.7: 94.43  Prec@0.8: 93.74  Prec@0.9: 84.45  
+--- Epoch: 34 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 91.94
+Overall IoU: 92.07
+Prec@0.5: 96.75  Prec@0.6: 95.59  Prec@0.7: 94.20  Prec@0.8: 93.27  Prec@0.9: 83.76  
+[EMA Model Results]
+Final results:
+Mean IoU: 92.37
+Overall IoU: 92.31
+Prec@0.5: 97.22  Prec@0.6: 96.29  Prec@0.7: 94.43  Prec@0.8: 93.74  Prec@0.9: 84.45  
+--- Epoch: 35 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 92.26
+Overall IoU: 92.40
+Prec@0.5: 96.98  Prec@0.6: 96.29  Prec@0.7: 93.97  Prec@0.8: 93.04  Prec@0.9: 84.45  
+[EMA Model Results]
+Final results:
+Mean IoU: 92.52
+Overall IoU: 92.45
+Prec@0.5: 97.22  Prec@0.6: 96.29  Prec@0.7: 94.43  Prec@0.8: 93.97  Prec@0.9: 85.38  
+--- Epoch: 36 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 92.53
+Overall IoU: 92.55
+Prec@0.5: 97.45  Prec@0.6: 96.06  Prec@0.7: 94.43  Prec@0.8: 93.74  Prec@0.9: 85.38  
+[EMA Model Results]
+Final results:
+Mean IoU: 92.65
+Overall IoU: 92.60
+Prec@0.5: 96.98  Prec@0.6: 96.29  Prec@0.7: 94.20  Prec@0.8: 93.97  Prec@0.9: 85.61  
+--- Epoch: 37 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 92.39
+Overall IoU: 92.54
+Prec@0.5: 97.45  Prec@0.6: 96.29  Prec@0.7: 94.90  Prec@0.8: 93.04  Prec@0.9: 84.22  
+[EMA Model Results]
+Final results:
+Mean IoU: 92.81
+Overall IoU: 92.74
+Prec@0.5: 96.98  Prec@0.6: 96.29  Prec@0.7: 94.90  Prec@0.8: 93.74  Prec@0.9: 85.85  
+--- Epoch: 38 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 92.52
+Overall IoU: 92.70
+Prec@0.5: 97.22  Prec@0.6: 95.82  Prec@0.7: 94.90  Prec@0.8: 93.27  Prec@0.9: 85.61  
+[EMA Model Results]
+Final results:
+Mean IoU: 92.97
+Overall IoU: 92.86
+Prec@0.5: 97.22  Prec@0.6: 96.29  Prec@0.7: 94.90  Prec@0.8: 93.97  Prec@0.9: 86.54  
+--- Epoch: 39 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 92.96
+Overall IoU: 92.85
+Prec@0.5: 97.22  Prec@0.6: 96.06  Prec@0.7: 94.66  Prec@0.8: 94.20  Prec@0.9: 86.54  
+[EMA Model Results]
+Final results:
+Mean IoU: 93.04
+Overall IoU: 92.96
+Prec@0.5: 97.22  Prec@0.6: 96.29  Prec@0.7: 94.90  Prec@0.8: 93.74  Prec@0.9: 87.24  
+--- Epoch: 40 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 92.91
+Overall IoU: 92.90
+Prec@0.5: 97.45  Prec@0.6: 96.06  Prec@0.7: 94.90  Prec@0.8: 94.20  Prec@0.9: 85.15  
+[EMA Model Results]
+Final results:
+Mean IoU: 93.12
+Overall IoU: 93.05
+Prec@0.5: 97.22  Prec@0.6: 96.29  Prec@0.7: 94.90  Prec@0.8: 93.50  Prec@0.9: 87.24  
+--- Epoch: 41 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 93.05
+Overall IoU: 92.93
+Prec@0.5: 97.22  Prec@0.6: 96.29  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 87.24  
+[EMA Model Results]
+Final results:
+Mean IoU: 93.30
+Overall IoU: 93.16
+Prec@0.5: 97.22  Prec@0.6: 96.29  Prec@0.7: 94.90  Prec@0.8: 93.97  Prec@0.9: 87.70  
+--- Epoch: 42 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 93.30
+Overall IoU: 93.28
+Prec@0.5: 97.45  Prec@0.6: 96.06  Prec@0.7: 94.66  Prec@0.8: 94.66  Prec@0.9: 87.01  
+[EMA Model Results]
+Final results:
+Mean IoU: 93.45
+Overall IoU: 93.30
+Prec@0.5: 97.68  Prec@0.6: 96.29  Prec@0.7: 94.90  Prec@0.8: 94.20  Prec@0.9: 87.47  
+--- Epoch: 43 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 93.41
+Overall IoU: 93.16
+Prec@0.5: 97.45  Prec@0.6: 96.75  Prec@0.7: 94.90  Prec@0.8: 94.43  Prec@0.9: 87.47  
+[EMA Model Results]
+Final results:
+Mean IoU: 93.55
+Overall IoU: 93.39
+Prec@0.5: 97.68  Prec@0.6: 96.29  Prec@0.7: 94.90  Prec@0.8: 94.43  Prec@0.9: 87.70  
+--- Epoch: 44 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 93.44
+Overall IoU: 93.33
+Prec@0.5: 97.91  Prec@0.6: 96.52  Prec@0.7: 94.66  Prec@0.8: 94.43  Prec@0.9: 87.70  
+[EMA Model Results]
+Final results:
+Mean IoU: 93.72
+Overall IoU: 93.52
+Prec@0.5: 97.91  Prec@0.6: 96.29  Prec@0.7: 94.90  Prec@0.8: 94.43  Prec@0.9: 88.63  
+--- Epoch: 45 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 93.53
+Overall IoU: 93.55
+Prec@0.5: 97.68  Prec@0.6: 96.75  Prec@0.7: 94.66  Prec@0.8: 94.66  Prec@0.9: 88.63  
+[EMA Model Results]
+Final results:
+Mean IoU: 93.75
+Overall IoU: 93.56
+Prec@0.5: 97.91  Prec@0.6: 96.29  Prec@0.7: 94.90  Prec@0.8: 94.43  Prec@0.9: 88.17  
+--- Epoch: 46 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 93.54
+Overall IoU: 93.59
+Prec@0.5: 97.68  Prec@0.6: 96.29  Prec@0.7: 94.66  Prec@0.8: 93.97  Prec@0.9: 88.17  
+[EMA Model Results]
+Final results:
+Mean IoU: 93.79
+Overall IoU: 93.64
+Prec@0.5: 97.91  Prec@0.6: 96.29  Prec@0.7: 94.90  Prec@0.8: 94.43  Prec@0.9: 88.63  
+--- Epoch: 47 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 93.53
+Overall IoU: 93.51
+Prec@0.5: 97.22  Prec@0.6: 96.29  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 88.63  
+[EMA Model Results]
+Final results:
+Mean IoU: 93.82
+Overall IoU: 93.70
+Prec@0.5: 97.91  Prec@0.6: 96.29  Prec@0.7: 94.90  Prec@0.8: 94.43  Prec@0.9: 87.94  
+--- Epoch: 48 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 93.66
+Overall IoU: 93.69
+Prec@0.5: 97.91  Prec@0.6: 96.75  Prec@0.7: 94.90  Prec@0.8: 94.20  Prec@0.9: 88.40  
+[EMA Model Results]
+Final results:
+Mean IoU: 93.95
+Overall IoU: 93.83
+Prec@0.5: 97.91  Prec@0.6: 96.29  Prec@0.7: 94.90  Prec@0.8: 94.43  Prec@0.9: 88.63  
+--- Epoch: 49 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 93.70
+Overall IoU: 93.66
+Prec@0.5: 98.38  Prec@0.6: 96.29  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 87.47  
+[EMA Model Results]
+Final results:
+Mean IoU: 93.95
+Overall IoU: 93.85
+Prec@0.5: 98.14  Prec@0.6: 96.29  Prec@0.7: 94.66  Prec@0.8: 94.20  Prec@0.9: 88.63  
+--- Epoch: 50 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 93.96
+Overall IoU: 93.80
+Prec@0.5: 98.38  Prec@0.6: 96.75  Prec@0.7: 94.66  Prec@0.8: 94.43  Prec@0.9: 89.10  
+[EMA Model Results]
+Final results:
+Mean IoU: 94.04
+Overall IoU: 93.94
+Prec@0.5: 97.91  Prec@0.6: 96.75  Prec@0.7: 94.66  Prec@0.8: 93.97  Prec@0.9: 89.33  
+--- Epoch: 51 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 93.89
+Overall IoU: 93.87
+Prec@0.5: 98.38  Prec@0.6: 96.98  Prec@0.7: 94.66  Prec@0.8: 94.20  Prec@0.9: 88.17  
+[EMA Model Results]
+Final results:
+Mean IoU: 94.06
+Overall IoU: 93.96
+Prec@0.5: 98.14  Prec@0.6: 96.75  Prec@0.7: 94.66  Prec@0.8: 94.20  Prec@0.9: 89.10  
+--- Epoch: 52 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 93.98
+Overall IoU: 93.91
+Prec@0.5: 98.14  Prec@0.6: 96.98  Prec@0.7: 94.66  Prec@0.8: 93.97  Prec@0.9: 88.86  
+[EMA Model Results]
+Final results:
+Mean IoU: 94.11
+Overall IoU: 94.01
+Prec@0.5: 98.14  Prec@0.6: 96.75  Prec@0.7: 94.66  Prec@0.8: 94.20  Prec@0.9: 88.63  
+--- Epoch: 53 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 94.08
+Overall IoU: 94.03
+Prec@0.5: 98.61  Prec@0.6: 97.22  Prec@0.7: 94.66  Prec@0.8: 94.20  Prec@0.9: 88.63  
+[EMA Model Results]
+Final results:
+Mean IoU: 94.17
+Overall IoU: 94.11
+Prec@0.5: 98.38  Prec@0.6: 96.98  Prec@0.7: 94.66  Prec@0.8: 94.20  Prec@0.9: 89.10  
+--- Epoch: 54 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 94.08
+Overall IoU: 94.09
+Prec@0.5: 98.61  Prec@0.6: 96.98  Prec@0.7: 94.90  Prec@0.8: 93.97  Prec@0.9: 88.86  
+[EMA Model Results]
+Final results:
+Mean IoU: 94.19
+Overall IoU: 94.15
+Prec@0.5: 98.38  Prec@0.6: 96.98  Prec@0.7: 94.66  Prec@0.8: 94.20  Prec@0.9: 89.10  
+--- Epoch: 55 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 93.98
+Overall IoU: 93.96
+Prec@0.5: 98.14  Prec@0.6: 96.75  Prec@0.7: 94.43  Prec@0.8: 93.74  Prec@0.9: 89.10  
+[EMA Model Results]
+Final results:
+Mean IoU: 94.22
+Overall IoU: 94.18
+Prec@0.5: 98.14  Prec@0.6: 97.45  Prec@0.7: 94.66  Prec@0.8: 94.20  Prec@0.9: 88.86  
+--- Epoch: 56 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 94.14
+Overall IoU: 94.15
+Prec@0.5: 98.14  Prec@0.6: 97.22  Prec@0.7: 94.43  Prec@0.8: 93.97  Prec@0.9: 89.10  
+[EMA Model Results]
+Final results:
+Mean IoU: 94.28
+Overall IoU: 94.24
+Prec@0.5: 98.14  Prec@0.6: 97.45  Prec@0.7: 94.66  Prec@0.8: 94.20  Prec@0.9: 89.33  
+--- Epoch: 57 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 94.29
+Overall IoU: 94.30
+Prec@0.5: 98.14  Prec@0.6: 97.22  Prec@0.7: 94.90  Prec@0.8: 94.43  Prec@0.9: 89.10  
+[EMA Model Results]
+Final results:
+Mean IoU: 94.31
+Overall IoU: 94.27
+Prec@0.5: 98.14  Prec@0.6: 97.45  Prec@0.7: 94.66  Prec@0.8: 94.43  Prec@0.9: 89.33  
+--- Epoch: 58 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 94.19
+Overall IoU: 94.13
+Prec@0.5: 98.14  Prec@0.6: 97.22  Prec@0.7: 94.43  Prec@0.8: 93.74  Prec@0.9: 88.86  
+[EMA Model Results]
+Final results:
+Mean IoU: 94.32
+Overall IoU: 94.28
+Prec@0.5: 98.14  Prec@0.6: 97.22  Prec@0.7: 94.66  Prec@0.8: 94.20  Prec@0.9: 89.33  
+--- Epoch: 59 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 94.29
+Overall IoU: 94.28
+Prec@0.5: 97.91  Prec@0.6: 97.22  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 89.33  
+[EMA Model Results]
+Final results:
+Mean IoU: 94.31
+Overall IoU: 94.30
+Prec@0.5: 98.14  Prec@0.6: 97.22  Prec@0.7: 94.66  Prec@0.8: 93.97  Prec@0.9: 89.10  
+--- Epoch: 60 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 94.33
+Overall IoU: 94.37
+Prec@0.5: 98.14  Prec@0.6: 97.22  Prec@0.7: 94.66  Prec@0.8: 94.20  Prec@0.9: 89.33  
+[EMA Model Results]
+Final results:
+Mean IoU: 94.34
+Overall IoU: 94.32
+Prec@0.5: 98.14  Prec@0.6: 97.22  Prec@0.7: 94.66  Prec@0.8: 94.20  Prec@0.9: 89.10  
+--- Epoch: 61 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 94.33
+Overall IoU: 94.31
+Prec@0.5: 98.14  Prec@0.6: 96.98  Prec@0.7: 94.90  Prec@0.8: 94.20  Prec@0.9: 89.56  
+[EMA Model Results]
+Final results:
+Mean IoU: 94.33
+Overall IoU: 94.32
+Prec@0.5: 98.14  Prec@0.6: 97.22  Prec@0.7: 94.66  Prec@0.8: 93.97  Prec@0.9: 89.10  
+--- Epoch: 62 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 94.36
+Overall IoU: 94.38
+Prec@0.5: 98.14  Prec@0.6: 97.22  Prec@0.7: 94.66  Prec@0.8: 94.43  Prec@0.9: 89.56  
+[EMA Model Results]
+Final results:
+Mean IoU: 94.39
+Overall IoU: 94.37
+Prec@0.5: 98.14  Prec@0.6: 97.22  Prec@0.7: 94.90  Prec@0.8: 94.20  Prec@0.9: 89.56  
+--- Epoch: 63 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 94.39
+Overall IoU: 94.36
+Prec@0.5: 98.14  Prec@0.6: 97.45  Prec@0.7: 94.90  Prec@0.8: 94.43  Prec@0.9: 89.33  
+[EMA Model Results]
+Final results:
+Mean IoU: 94.41
+Overall IoU: 94.42
+Prec@0.5: 98.14  Prec@0.6: 97.22  Prec@0.7: 94.90  Prec@0.8: 94.20  Prec@0.9: 89.56  
+--- Epoch: 64 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 94.38
+Overall IoU: 94.41
+Prec@0.5: 98.14  Prec@0.6: 97.22  Prec@0.7: 94.43  Prec@0.8: 94.20  Prec@0.9: 90.02  
+[EMA Model Results]
+Final results:
+Mean IoU: 94.44
+Overall IoU: 94.45
+Prec@0.5: 98.14  Prec@0.6: 97.45  Prec@0.7: 94.90  Prec@0.8: 94.20  Prec@0.9: 89.33  
+--- Epoch: 65 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 94.49
+Overall IoU: 94.51
+Prec@0.5: 98.14  Prec@0.6: 97.45  Prec@0.7: 94.66  Prec@0.8: 94.43  Prec@0.9: 90.26  
+[EMA Model Results]
+Final results:
+Mean IoU: 94.45
+Overall IoU: 94.46
+Prec@0.5: 98.14  Prec@0.6: 97.45  Prec@0.7: 94.90  Prec@0.8: 94.43  Prec@0.9: 89.33  
+--- Epoch: 66 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 94.42
+Overall IoU: 94.49
+Prec@0.5: 98.14  Prec@0.6: 97.45  Prec@0.7: 94.66  Prec@0.8: 93.97  Prec@0.9: 89.79  
+[EMA Model Results]
+Final results:
+Mean IoU: 94.46
+Overall IoU: 94.48
+Prec@0.5: 98.14  Prec@0.6: 97.45  Prec@0.7: 94.90  Prec@0.8: 94.43  Prec@0.9: 89.33  
+--- Epoch: 67 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 94.52
+Overall IoU: 94.56
+Prec@0.5: 98.14  Prec@0.6: 97.45  Prec@0.7: 94.90  Prec@0.8: 94.43  Prec@0.9: 89.79  
+[EMA Model Results]
+Final results:
+Mean IoU: 94.50
+Overall IoU: 94.52
+Prec@0.5: 98.14  Prec@0.6: 97.45  Prec@0.7: 94.90  Prec@0.8: 94.43  Prec@0.9: 90.02  
+--- Epoch: 68 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 94.50
+Overall IoU: 94.53
+Prec@0.5: 98.14  Prec@0.6: 97.45  Prec@0.7: 94.90  Prec@0.8: 94.20  Prec@0.9: 89.79  
+[EMA Model Results]
+Final results:
+Mean IoU: 94.49
+Overall IoU: 94.52
+Prec@0.5: 98.14  Prec@0.6: 97.45  Prec@0.7: 94.66  Prec@0.8: 94.43  Prec@0.9: 89.79  
+--- Epoch: 69 ---
+[Raw Model Results]
+Final results:
+Mean IoU: 94.50
+Overall IoU: 94.55
+Prec@0.5: 98.14  Prec@0.6: 97.45  Prec@0.7: 94.90  Prec@0.8: 94.43  Prec@0.9: 90.02  
+[EMA Model Results]
+Final results:
+Mean IoU: 94.49
+Overall IoU: 94.53
+Prec@0.5: 98.14  Prec@0.6: 97.45  Prec@0.7: 94.90  Prec@0.8: 94.43  Prec@0.9: 90.02  

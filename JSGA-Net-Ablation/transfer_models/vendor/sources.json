@@ -1,0 +1,149 @@
+{
+  "lscf": {
+    "url": "https://github.com/chunbai1/LSCF",
+    "commit": "dc6e9cdeeced1bad489e926a45b4fc4bc3ed3b16"
+  },
+  "rmsin": {
+    "url": "https://github.com/Lsan2401/RMSIN",
+    "archive_sha256": "6f0af5efd3142001c0c35fd556745f207fab24602329be55f87d842eaf3d7891"
+  },
+  "files": [
+    {
+      "file": "lscf/LICENSE",
+      "source": "review\\external_sources\\LSCF_official\\LICENSE",
+      "upstream_sha256": "098db0a9a7b10444efae1b91a897694a25330682d26f7c258010b3028666dbd7",
+      "vendored_sha256": "0fb6f99b92b6615654b7396a072e2994cdd8746a1c42edc3480fd53d41b91df1",
+      "replacements": []
+    },
+    {
+      "file": "lscf/utils.py",
+      "source": "review\\external_sources\\LSCF_official\\module\\utils.py",
+      "upstream_sha256": "17ae61c960102cc9fbae1afaf7cb4ae3b38a57435ae264561de03e4ee935da53",
+      "vendored_sha256": "3df94a96315dad39d6ac16c3bb2fce545c51c8c134b3adfcad0d3aa8a5bd0366",
+      "replacements": [
+        [
+          "from timm.layers import trunc_normal_",
+          "from torch.nn.init import trunc_normal_"
+        ]
+      ]
+    },
+    {
+      "file": "lscf/fusion.py",
+      "source": "review\\external_sources\\LSCF_official\\module\\MSCFNet_fusion.py",
+      "upstream_sha256": "fa9c78a76c8cbffcab908faea8b0c70af2cfc788d3968ad1bbc0f4fde9a3b9b6",
+      "vendored_sha256": "9f2572925253596bb07dabc233a99a9afc9783cbe513b9dbc00093d12ee7eb5c",
+      "replacements": []
+    },
+    {
+      "file": "lscf/decoder_utils.py",
+      "source": "review\\external_sources\\LSCF_official\\decoder\\utils.py",
+      "upstream_sha256": "fddd89847cf9067c9d30c83e93ca261f47de1c08cf96bed08230ca7c61f693de",
+      "vendored_sha256": "22cb4d0222c09e2e8a8397fd29b000a2069b8960596a3d61270f1eed813e3d4d",
+      "replacements": []
+    },
+    {
+      "file": "lscf/FreqFusion.py",
+      "source": "review\\external_sources\\LSCF_official\\decoder\\FreqFusion.py",
+      "upstream_sha256": "4a9279d73ca10e908031c7d8fcdd588e4556d9d784163bb009ce3dc71deae196",
+      "vendored_sha256": "c44ff4b78e1724ef26db314adee377b33aaa05d12c101833d826f4617012a4a7",
+      "replacements": [
+        [
+          "from mmcv.ops.carafe import normal_init, xavier_init, carafe",
+          "from mmcv.ops.carafe import normal_init, xavier_init, carafe as _compiled_carafe"
+        ],
+        [
+          "def normal_init(module, mean=0, std=1, bias=0):",
+          "def carafe(features, masks, kernel_size, group_size, scale_factor):\n    # MMCV CARAFE supports FP16, but its feature and mask dtypes must agree.\n    # Hamming normalization may promote masks to FP32; align at the kernel boundary.\n    dtype = torch.float16 if features.is_cuda and torch.is_autocast_enabled() else features.dtype\n    with torch.autocast(device_type=features.device.type, enabled=False):\n        return _compiled_carafe(features.to(dtype).contiguous(), masks.to(dtype).contiguous(),\n                                kernel_size, group_size, scale_factor)\n\n\ndef normal_init(module, mean=0, std=1, bias=0):"
+        ]
+      ]
+    },
+    {
+      "file": "lscf/decoder.py",
+      "source": "review\\external_sources\\LSCF_official\\decoder\\freq_lavt.py",
+      "upstream_sha256": "ffeb83475d46014f8cc79fd9a677fd377c818b6cfc914f00a8d8ae06ba891d04",
+      "vendored_sha256": "ad8da6eaf0ed6863df7c0f5e52b8d93aede4a0bb429d3b1b703f59cf9f9d7eb9",
+      "replacements": [
+        [
+          "from .utils import CLIM, CBR",
+          "from .decoder_utils import CLIM, CBR"
+        ]
+      ]
+    },
+    {
+      "file": "rmsin/cim.py",
+      "source": "review\\external_sources\\RMSIN_official\\lib\\cross_scale_interaction.py",
+      "upstream_sha256": "eb9951b74711b6167ab3f9ffdd1321abf41209c7871dc22727f81b5f50e5a2e2",
+      "vendored_sha256": "9c4f72ffc93500413a3e34d7845a8741d238ecdabec15d80a7407c680c5ea152",
+      "replacements": []
+    },
+    {
+      "file": "rmsin/various_receptive.py",
+      "source": "review\\external_sources\\RMSIN_official\\lib\\various_receptive.py",
+      "upstream_sha256": "506c5881bd448a50a1fae937c2e5818e33e9e3d4863a2d6946442d5809f57ecb",
+      "vendored_sha256": "af66862f2a77424f537e360b40654abc334e59dd77cc06336d53cc4aed3d36b4",
+      "replacements": []
+    },
+    {
+      "file": "rmsin/decoder.py",
+      "source": "review\\external_sources\\RMSIN_official\\lib\\mask_predictor.py",
+      "upstream_sha256": "43785f50722b90f8f06b6717660c322a1847ed1c904c0a08fc5482e3ee2714bb",
+      "vendored_sha256": "1261e929338d66b1b1b7b18e7e0c9c7349a1fed9d4e982608803805fb3b7d7d5",
+      "replacements": [
+        [
+          "from arc import AdaptiveRotatedConv2d, RountingFunction",
+          "from .arc import AdaptiveRotatedConv2d, RountingFunction"
+        ]
+      ]
+    },
+    {
+      "file": "rmsin/arc/adaptive_rotated_conv.py",
+      "source": "review\\external_sources\\RMSIN_official\\arc\\adaptive_rotated_conv.py",
+      "upstream_sha256": "5ba6f038a6b854c583738c49ec38f50061839fb597df12b02bf01586f54ac5a4",
+      "vendored_sha256": "680d0138f4e07e1507868dc2f743ec3f04f521d5a497c59b43baa5818d8b5a44",
+      "replacements": []
+    },
+    {
+      "file": "rmsin/arc/routing_function.py",
+      "source": "review\\external_sources\\RMSIN_official\\arc\\routing_function.py",
+      "upstream_sha256": "acd1f4909cc3d9f28c02026f2750bb5085ee80c255bffcc16da3ae6f69591ab9",
+      "vendored_sha256": "720c28b0cc1be7e581fee2193cc4e92f71f68cb1d3c12f8a1dec182ac790ae1f",
+      "replacements": [
+        [
+          "import einops",
+          "# The two layout-only rearranges below use torch.permute."
+        ],
+        [
+          "einops.rearrange(x, 'b c h w -> b h w c')",
+          "x.permute(0, 2, 3, 1)"
+        ],
+        [
+          "einops.rearrange(x, 'b h w c -> b c h w')",
+          "x.permute(0, 3, 1, 2)"
+        ]
+      ]
+    },
+    {
+      "file": "rmsin/arc/weight_init.py",
+      "source": "review\\external_sources\\RMSIN_official\\arc\\weight_init.py",
+      "upstream_sha256": "ddd3f041fc9e58d278ac411392823aeb5a249b4e54cbb73154bc45b1bfe99bf2",
+      "vendored_sha256": "322e2b871febc1f1b49c4ce0cb692386a618a38c19a3373c76f7c6a46700691b",
+      "replacements": []
+    },
+    {
+      "file": "rmsin/arc/__init__.py",
+      "source": "review\\external_sources\\RMSIN_official\\arc\\__init__.py",
+      "upstream_sha256": "201d8bd4cfcb6a2c03f8e9450caeff9556afdfbd0131d8dd7b4135ffe2e8c8db",
+      "vendored_sha256": "75fc6388a56a031e03b6f59b5f55dcb25e34f9b504e0e99f230f9a2afe28a9aa",
+      "replacements": []
+    },
+    {
+      "file": "rmsin/pwam.py",
+      "source": "RMSIN/lib/backbone.py",
+      "upstream_sha256": "80a048a65d3a061922194524a066198cc2db8c23e440fc7beb748b54ff8137d5",
+      "selection": [
+        "PWAM",
+        "SpatialImageLanguageAttention"
+      ]
+    }
+  ]
+}

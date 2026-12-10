@@ -1,0 +1,46 @@
+dataset: RefSegRS
+data_root: RSFM_RIS_Datasets/RefSegRS
+crop_size: 512
+
+model:
+  backbone:
+    type: swin_base
+    pretrained: pretrained_weights/swin_base_patch4_window12_384_22k.pth
+    kwargs:
+      in_channels: 3
+      vlf_ris: MSCFNet
+      with_cp: false
+      num_heads_fusion:
+        - 8
+        - 8
+        - 8
+        - 8
+      window_size: 12
+
+  text_encoder:
+    type: bert-base-uncased
+
+  decoder:
+    type: FreqLAVTHead
+
+find_unused_parameters: True
+
+epochs: 50
+batch_size: 4
+
+optimizer:
+  type: AdamW
+  kwargs:
+    lr: 0.00003
+    weight_decay: 0.01
+    lr_multi: 1.0
+
+lr_scheduler:
+  type: poly
+  kwargs:
+    update_type: iter
+
+criterion:
+  type: RMSINLoss
+  kwargs:
+    ignore_index: 255

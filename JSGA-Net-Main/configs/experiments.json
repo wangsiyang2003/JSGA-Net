@@ -1,0 +1,524 @@
+{
+  "refsegrs-full-large-480-seed2401": {
+    "dataset": "refsegrs",
+    "experiment": "full",
+    "backbone": "large",
+    "image_size": 480,
+    "epochs": 70,
+    "batch_size_per_gpu": 6,
+    "lr": 5e-05,
+    "world_size": 1,
+    "seed": 2401,
+    "srca_depth": 3,
+    "srca_heads": 4,
+    "ema_decay": 0.999,
+    "amp": "fp16",
+    "evaluation_split": "test",
+    "tables": [
+      "I",
+      "II",
+      "V",
+      "VIII",
+      "XI",
+      "XII",
+      "XVI"
+    ],
+    "max_text_tokens": 20,
+    "weight_decay": 0.01,
+    "poly_power": 0.9,
+    "lr_multipliers": {
+      "backbone": 0.4,
+      "bert": 0.2,
+      "modulation": 2.0,
+      "remaining": 1.0
+    },
+    "loss": {
+      "prior_weight": 2.0,
+      "bce_weight": 7.0,
+      "dice_weight": 3.0,
+      "chief_weight": 2.0,
+      "match_weight": 2.0,
+      "cls_weight": 2.0,
+      "temperature": 0.07,
+      "foreground_weight": 1.1,
+      "background_weight": 0.9
+    }
+  },
+  "refsegrs-full-base-480-seed2401": {
+    "dataset": "refsegrs",
+    "experiment": "full",
+    "backbone": "base",
+    "image_size": 480,
+    "epochs": 70,
+    "batch_size_per_gpu": 6,
+    "lr": 5e-05,
+    "world_size": 1,
+    "seed": 2401,
+    "srca_depth": 3,
+    "srca_heads": 4,
+    "ema_decay": 0.999,
+    "amp": "fp16",
+    "evaluation_split": "test",
+    "tables": [
+      "II"
+    ],
+    "max_text_tokens": 20,
+    "weight_decay": 0.01,
+    "poly_power": 0.9,
+    "lr_multipliers": {
+      "backbone": 0.4,
+      "bert": 0.2,
+      "modulation": 2.0,
+      "remaining": 1.0
+    },
+    "loss": {
+      "prior_weight": 2.0,
+      "bce_weight": 7.0,
+      "dice_weight": 3.0,
+      "chief_weight": 2.0,
+      "match_weight": 2.0,
+      "cls_weight": 2.0,
+      "temperature": 0.07,
+      "foreground_weight": 1.1,
+      "background_weight": 0.9
+    }
+  },
+  "refsegrs-full-large-480-seed1898008": {
+    "dataset": "refsegrs",
+    "experiment": "full",
+    "backbone": "large",
+    "image_size": 480,
+    "epochs": 70,
+    "batch_size_per_gpu": 6,
+    "lr": 5e-05,
+    "world_size": 1,
+    "seed": 1898008,
+    "srca_depth": 3,
+    "srca_heads": 4,
+    "ema_decay": 0.999,
+    "amp": "fp16",
+    "evaluation_split": "test",
+    "tables": [
+      "V"
+    ],
+    "max_text_tokens": 20,
+    "weight_decay": 0.01,
+    "poly_power": 0.9,
+    "lr_multipliers": {
+      "backbone": 0.4,
+      "bert": 0.2,
+      "modulation": 2.0,
+      "remaining": 1.0
+    },
+    "loss": {
+      "prior_weight": 2.0,
+      "bce_weight": 7.0,
+      "dice_weight": 3.0,
+      "chief_weight": 2.0,
+      "match_weight": 2.0,
+      "cls_weight": 2.0,
+      "temperature": 0.07,
+      "foreground_weight": 1.1,
+      "background_weight": 0.9
+    }
+  },
+  "refsegrs-full-large-480-seed495942": {
+    "dataset": "refsegrs",
+    "experiment": "full",
+    "backbone": "large",
+    "image_size": 480,
+    "epochs": 70,
+    "batch_size_per_gpu": 6,
+    "lr": 5e-05,
+    "world_size": 1,
+    "seed": 495942,
+    "srca_depth": 3,
+    "srca_heads": 4,
+    "ema_decay": 0.999,
+    "amp": "fp16",
+    "evaluation_split": "test",
+    "tables": [
+      "V"
+    ],
+    "max_text_tokens": 20,
+    "weight_decay": 0.01,
+    "poly_power": 0.9,
+    "lr_multipliers": {
+      "backbone": 0.4,
+      "bert": 0.2,
+      "modulation": 2.0,
+      "remaining": 1.0
+    },
+    "loss": {
+      "prior_weight": 2.0,
+      "bce_weight": 7.0,
+      "dice_weight": 3.0,
+      "chief_weight": 2.0,
+      "match_weight": 2.0,
+      "cls_weight": 2.0,
+      "temperature": 0.07,
+      "foreground_weight": 1.1,
+      "background_weight": 0.9
+    }
+  },
+  "rrsisd-full-large-800-seed2401": {
+    "dataset": "rrsisd",
+    "experiment": "full",
+    "backbone": "large",
+    "image_size": 800,
+    "epochs": 50,
+    "batch_size_per_gpu": 2,
+    "lr": 3e-05,
+    "world_size": 4,
+    "seed": 2401,
+    "srca_depth": 3,
+    "srca_heads": 4,
+    "ema_decay": 0.999,
+    "amp": "fp16",
+    "evaluation_split": "test",
+    "tables": [
+      "I",
+      "III",
+      "V",
+      "IX",
+      "XI",
+      "XII",
+      "XVI",
+      "VI"
+    ],
+    "max_text_tokens": 22,
+    "weight_decay": 0.01,
+    "poly_power": 0.9,
+    "lr_multipliers": {
+      "backbone": 0.4,
+      "bert": 0.2,
+      "modulation": 2.0,
+      "remaining": 1.0
+    },
+    "loss": {
+      "prior_weight": 2.0,
+      "bce_weight": 7.0,
+      "dice_weight": 3.0,
+      "chief_weight": 2.0,
+      "match_weight": 2.0,
+      "cls_weight": 2.0,
+      "temperature": 0.07,
+      "foreground_weight": 1.1,
+      "background_weight": 0.9
+    }
+  },
+  "rrsisd-full-base-800-seed2401": {
+    "dataset": "rrsisd",
+    "experiment": "full",
+    "backbone": "base",
+    "image_size": 800,
+    "epochs": 50,
+    "batch_size_per_gpu": 2,
+    "lr": 3e-05,
+    "world_size": 4,
+    "seed": 2401,
+    "srca_depth": 3,
+    "srca_heads": 4,
+    "ema_decay": 0.999,
+    "amp": "fp16",
+    "evaluation_split": "test",
+    "tables": [
+      "III"
+    ],
+    "max_text_tokens": 22,
+    "weight_decay": 0.01,
+    "poly_power": 0.9,
+    "lr_multipliers": {
+      "backbone": 0.4,
+      "bert": 0.2,
+      "modulation": 2.0,
+      "remaining": 1.0
+    },
+    "loss": {
+      "prior_weight": 2.0,
+      "bce_weight": 7.0,
+      "dice_weight": 3.0,
+      "chief_weight": 2.0,
+      "match_weight": 2.0,
+      "cls_weight": 2.0,
+      "temperature": 0.07,
+      "foreground_weight": 1.1,
+      "background_weight": 0.9
+    }
+  },
+  "rrsisd-full-large-800-seed1898008": {
+    "dataset": "rrsisd",
+    "experiment": "full",
+    "backbone": "large",
+    "image_size": 800,
+    "epochs": 50,
+    "batch_size_per_gpu": 2,
+    "lr": 3e-05,
+    "world_size": 4,
+    "seed": 1898008,
+    "srca_depth": 3,
+    "srca_heads": 4,
+    "ema_decay": 0.999,
+    "amp": "fp16",
+    "evaluation_split": "test",
+    "tables": [
+      "V"
+    ],
+    "max_text_tokens": 22,
+    "weight_decay": 0.01,
+    "poly_power": 0.9,
+    "lr_multipliers": {
+      "backbone": 0.4,
+      "bert": 0.2,
+      "modulation": 2.0,
+      "remaining": 1.0
+    },
+    "loss": {
+      "prior_weight": 2.0,
+      "bce_weight": 7.0,
+      "dice_weight": 3.0,
+      "chief_weight": 2.0,
+      "match_weight": 2.0,
+      "cls_weight": 2.0,
+      "temperature": 0.07,
+      "foreground_weight": 1.1,
+      "background_weight": 0.9
+    }
+  },
+  "rrsisd-full-large-800-seed495942": {
+    "dataset": "rrsisd",
+    "experiment": "full",
+    "backbone": "large",
+    "image_size": 800,
+    "epochs": 50,
+    "batch_size_per_gpu": 2,
+    "lr": 3e-05,
+    "world_size": 4,
+    "seed": 495942,
+    "srca_depth": 3,
+    "srca_heads": 4,
+    "ema_decay": 0.999,
+    "amp": "fp16",
+    "evaluation_split": "test",
+    "tables": [
+      "V"
+    ],
+    "max_text_tokens": 22,
+    "weight_decay": 0.01,
+    "poly_power": 0.9,
+    "lr_multipliers": {
+      "backbone": 0.4,
+      "bert": 0.2,
+      "modulation": 2.0,
+      "remaining": 1.0
+    },
+    "loss": {
+      "prior_weight": 2.0,
+      "bce_weight": 7.0,
+      "dice_weight": 3.0,
+      "chief_weight": 2.0,
+      "match_weight": 2.0,
+      "cls_weight": 2.0,
+      "temperature": 0.07,
+      "foreground_weight": 1.1,
+      "background_weight": 0.9
+    }
+  },
+  "risbench-full-large-512-seed2401": {
+    "dataset": "risbench",
+    "experiment": "full",
+    "backbone": "large",
+    "image_size": 512,
+    "epochs": 50,
+    "batch_size_per_gpu": 5,
+    "lr": 5e-05,
+    "world_size": 4,
+    "seed": 2401,
+    "srca_depth": 3,
+    "srca_heads": 8,
+    "ema_decay": 0.999,
+    "amp": "fp16",
+    "evaluation_split": "test",
+    "tables": [
+      "I",
+      "IV",
+      "V",
+      "X"
+    ],
+    "max_text_tokens": 20,
+    "weight_decay": 0.01,
+    "poly_power": 0.9,
+    "lr_multipliers": {
+      "backbone": 0.1,
+      "bert": 0.1,
+      "remaining": 1.0
+    },
+    "loss": {
+      "prior_weight": 2.0,
+      "bce_weight": 8.0,
+      "dice_weight": 2.0,
+      "chief_weight": 1.0,
+      "match_weight": 2.0,
+      "cls_weight": 2.0,
+      "temperature": 0.07,
+      "foreground_weight": 1.1,
+      "background_weight": 0.9
+    },
+    "table_splits": {
+      "X": "val"
+    }
+  },
+  "risbench-full-base-512-seed2401": {
+    "dataset": "risbench",
+    "experiment": "full",
+    "backbone": "base",
+    "image_size": 512,
+    "epochs": 50,
+    "batch_size_per_gpu": 5,
+    "lr": 5e-05,
+    "world_size": 4,
+    "seed": 2401,
+    "srca_depth": 3,
+    "srca_heads": 8,
+    "ema_decay": 0.999,
+    "amp": "fp16",
+    "evaluation_split": "test",
+    "tables": [
+      "IV"
+    ],
+    "max_text_tokens": 20,
+    "weight_decay": 0.01,
+    "poly_power": 0.9,
+    "lr_multipliers": {
+      "backbone": 0.1,
+      "bert": 0.1,
+      "remaining": 1.0
+    },
+    "loss": {
+      "prior_weight": 2.0,
+      "bce_weight": 8.0,
+      "dice_weight": 2.0,
+      "chief_weight": 1.0,
+      "match_weight": 2.0,
+      "cls_weight": 2.0,
+      "temperature": 0.07,
+      "foreground_weight": 1.1,
+      "background_weight": 0.9
+    }
+  },
+  "risbench-full-large-512-seed1898008": {
+    "dataset": "risbench",
+    "experiment": "full",
+    "backbone": "large",
+    "image_size": 512,
+    "epochs": 50,
+    "batch_size_per_gpu": 5,
+    "lr": 5e-05,
+    "world_size": 4,
+    "seed": 1898008,
+    "srca_depth": 3,
+    "srca_heads": 8,
+    "ema_decay": 0.999,
+    "amp": "fp16",
+    "evaluation_split": "test",
+    "tables": [
+      "V"
+    ],
+    "max_text_tokens": 20,
+    "weight_decay": 0.01,
+    "poly_power": 0.9,
+    "lr_multipliers": {
+      "backbone": 0.1,
+      "bert": 0.1,
+      "remaining": 1.0
+    },
+    "loss": {
+      "prior_weight": 2.0,
+      "bce_weight": 8.0,
+      "dice_weight": 2.0,
+      "chief_weight": 1.0,
+      "match_weight": 2.0,
+      "cls_weight": 2.0,
+      "temperature": 0.07,
+      "foreground_weight": 1.1,
+      "background_weight": 0.9
+    }
+  },
+  "risbench-full-large-512-seed495942": {
+    "dataset": "risbench",
+    "experiment": "full",
+    "backbone": "large",
+    "image_size": 512,
+    "epochs": 50,
+    "batch_size_per_gpu": 5,
+    "lr": 5e-05,
+    "world_size": 4,
+    "seed": 495942,
+    "srca_depth": 3,
+    "srca_heads": 8,
+    "ema_decay": 0.999,
+    "amp": "fp16",
+    "evaluation_split": "test",
+    "tables": [
+      "V"
+    ],
+    "max_text_tokens": 20,
+    "weight_decay": 0.01,
+    "poly_power": 0.9,
+    "lr_multipliers": {
+      "backbone": 0.1,
+      "bert": 0.1,
+      "remaining": 1.0
+    },
+    "loss": {
+      "prior_weight": 2.0,
+      "bce_weight": 8.0,
+      "dice_weight": 2.0,
+      "chief_weight": 1.0,
+      "match_weight": 2.0,
+      "cls_weight": 2.0,
+      "temperature": 0.07,
+      "foreground_weight": 1.1,
+      "background_weight": 0.9
+    }
+  },
+  "refsegrs-full-large-512-seed2401": {
+    "dataset": "refsegrs",
+    "experiment": "full",
+    "backbone": "large",
+    "image_size": 512,
+    "epochs": 70,
+    "batch_size_per_gpu": 6,
+    "lr": 5e-05,
+    "world_size": 1,
+    "seed": 2401,
+    "srca_depth": 3,
+    "srca_heads": 4,
+    "ema_decay": 0.999,
+    "amp": "fp16",
+    "evaluation_split": "test",
+    "tables": [
+      "II"
+    ],
+    "max_text_tokens": 20,
+    "weight_decay": 0.01,
+    "poly_power": 0.9,
+    "lr_multipliers": {
+      "backbone": 0.4,
+      "bert": 0.2,
+      "modulation": 2.0,
+      "remaining": 1.0
+    },
+    "loss": {
+      "prior_weight": 2.0,
+      "bce_weight": 7.0,
+      "dice_weight": 3.0,
+      "chief_weight": 2.0,
+      "match_weight": 2.0,
+      "cls_weight": 2.0,
+      "temperature": 0.07,
+      "foreground_weight": 1.1,
+      "background_weight": 0.9
+    }
+  }
+}

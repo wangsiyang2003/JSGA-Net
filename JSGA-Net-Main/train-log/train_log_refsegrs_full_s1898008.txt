@@ -1,0 +1,773 @@
+
+==================== Start Training: refsegrs_full_s1898008 ====================
+EMA decay=0.999, updates=0; segmentation only, current BERT
+--- Epoch: 0 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 42.25
+Overall IoU: 54.68
+Prec@0.5: 47.80  Prec@0.6: 23.43  Prec@0.7: 8.35  Prec@0.8: 3.48  Prec@0.9: 0.00  
+[EMA; current BERT; updates=354]
+Final results:
+Mean IoU: 2.12
+Overall IoU: 5.09
+Prec@0.5: 0.00  Prec@0.6: 0.00  Prec@0.7: 0.00  Prec@0.8: 0.00  Prec@0.9: 0.00  
+--- Epoch: 1 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 52.81
+Overall IoU: 62.20
+Prec@0.5: 64.97  Prec@0.6: 50.12  Prec@0.7: 23.67  Prec@0.8: 8.82  Prec@0.9: 1.86  
+[EMA; current BERT; updates=716]
+Final results:
+Mean IoU: 19.04
+Overall IoU: 43.43
+Prec@0.5: 13.69  Prec@0.6: 7.19  Prec@0.7: 2.55  Prec@0.8: 0.70  Prec@0.9: 0.00  
+--- Epoch: 2 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 61.79
+Overall IoU: 67.81
+Prec@0.5: 77.49  Prec@0.6: 67.75  Prec@0.7: 42.23  Prec@0.8: 18.10  Prec@0.9: 3.25  
+[EMA; current BERT; updates=1078]
+Final results:
+Mean IoU: 38.39
+Overall IoU: 57.54
+Prec@0.5: 32.02  Prec@0.6: 19.49  Prec@0.7: 9.74  Prec@0.8: 3.94  Prec@0.9: 0.93  
+--- Epoch: 3 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 65.88
+Overall IoU: 73.07
+Prec@0.5: 82.13  Prec@0.6: 75.17  Prec@0.7: 55.22  Prec@0.8: 22.51  Prec@0.9: 4.18  
+[EMA; current BERT; updates=1440]
+Final results:
+Mean IoU: 52.07
+Overall IoU: 64.58
+Prec@0.5: 64.04  Prec@0.6: 40.14  Prec@0.7: 17.40  Prec@0.8: 7.66  Prec@0.9: 2.55  
+--- Epoch: 4 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 70.05
+Overall IoU: 74.28
+Prec@0.5: 86.54  Prec@0.6: 81.21  Prec@0.7: 70.30  Prec@0.8: 30.86  Prec@0.9: 4.64  
+[EMA; current BERT; updates=1802]
+Final results:
+Mean IoU: 60.25
+Overall IoU: 69.21
+Prec@0.5: 76.57  Prec@0.6: 63.11  Prec@0.7: 35.73  Prec@0.8: 11.60  Prec@0.9: 2.55  
+--- Epoch: 5 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 73.62
+Overall IoU: 78.24
+Prec@0.5: 89.79  Prec@0.6: 83.99  Prec@0.7: 75.64  Prec@0.8: 43.62  Prec@0.9: 8.58  
+[EMA; current BERT; updates=2164]
+Final results:
+Mean IoU: 66.08
+Overall IoU: 72.74
+Prec@0.5: 82.60  Prec@0.6: 74.71  Prec@0.7: 54.52  Prec@0.8: 22.51  Prec@0.9: 3.48  
+--- Epoch: 6 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 75.88
+Overall IoU: 79.48
+Prec@0.5: 93.27  Prec@0.6: 88.40  Prec@0.7: 77.73  Prec@0.8: 50.35  Prec@0.9: 11.14  
+[EMA; current BERT; updates=2526]
+Final results:
+Mean IoU: 70.53
+Overall IoU: 75.94
+Prec@0.5: 87.94  Prec@0.6: 81.90  Prec@0.7: 69.61  Prec@0.8: 31.09  Prec@0.9: 4.18  
+--- Epoch: 7 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 78.89
+Overall IoU: 81.31
+Prec@0.5: 93.50  Prec@0.6: 90.49  Prec@0.7: 83.53  Prec@0.8: 65.89  Prec@0.9: 16.47  
+[EMA; current BERT; updates=2888]
+Final results:
+Mean IoU: 74.45
+Overall IoU: 78.70
+Prec@0.5: 91.65  Prec@0.6: 87.01  Prec@0.7: 77.49  Prec@0.8: 40.37  Prec@0.9: 7.42  
+--- Epoch: 8 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 80.91
+Overall IoU: 83.08
+Prec@0.5: 95.13  Prec@0.6: 91.65  Prec@0.7: 86.54  Prec@0.8: 74.01  Prec@0.9: 17.17  
+[EMA; current BERT; updates=3250]
+Final results:
+Mean IoU: 77.35
+Overall IoU: 80.64
+Prec@0.5: 93.04  Prec@0.6: 90.02  Prec@0.7: 83.06  Prec@0.8: 57.08  Prec@0.9: 10.90  
+--- Epoch: 9 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 80.89
+Overall IoU: 82.53
+Prec@0.5: 93.74  Prec@0.6: 90.95  Prec@0.7: 84.69  Prec@0.8: 72.62  Prec@0.9: 25.29  
+[EMA; current BERT; updates=3612]
+Final results:
+Mean IoU: 79.52
+Overall IoU: 81.95
+Prec@0.5: 94.20  Prec@0.6: 90.26  Prec@0.7: 84.45  Prec@0.8: 68.91  Prec@0.9: 18.33  
+--- Epoch: 10 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 82.46
+Overall IoU: 83.82
+Prec@0.5: 95.13  Prec@0.6: 91.65  Prec@0.7: 87.01  Prec@0.8: 77.49  Prec@0.9: 29.70  
+[EMA; current BERT; updates=3974]
+Final results:
+Mean IoU: 81.19
+Overall IoU: 83.20
+Prec@0.5: 95.13  Prec@0.6: 92.11  Prec@0.7: 86.31  Prec@0.8: 74.01  Prec@0.9: 21.81  
+--- Epoch: 11 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 83.24
+Overall IoU: 84.81
+Prec@0.5: 95.36  Prec@0.6: 93.50  Prec@0.7: 88.40  Prec@0.8: 78.65  Prec@0.9: 33.41  
+[EMA; current BERT; updates=4336]
+Final results:
+Mean IoU: 82.47
+Overall IoU: 84.12
+Prec@0.5: 95.36  Prec@0.6: 93.04  Prec@0.7: 87.24  Prec@0.8: 77.73  Prec@0.9: 27.15  
+--- Epoch: 12 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 84.65
+Overall IoU: 85.49
+Prec@0.5: 95.82  Prec@0.6: 93.04  Prec@0.7: 90.02  Prec@0.8: 81.67  Prec@0.9: 42.69  
+[EMA; current BERT; updates=4696]
+Final results:
+Mean IoU: 83.61
+Overall IoU: 84.86
+Prec@0.5: 95.82  Prec@0.6: 93.27  Prec@0.7: 88.63  Prec@0.8: 81.44  Prec@0.9: 33.18  
+--- Epoch: 13 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 85.67
+Overall IoU: 86.13
+Prec@0.5: 96.29  Prec@0.6: 93.97  Prec@0.7: 90.72  Prec@0.8: 83.76  Prec@0.9: 49.88  
+[EMA; current BERT; updates=5058]
+Final results:
+Mean IoU: 84.75
+Overall IoU: 85.58
+Prec@0.5: 95.82  Prec@0.6: 94.20  Prec@0.7: 90.26  Prec@0.8: 83.53  Prec@0.9: 37.35  
+--- Epoch: 14 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 85.99
+Overall IoU: 86.26
+Prec@0.5: 95.82  Prec@0.6: 94.43  Prec@0.7: 89.79  Prec@0.8: 83.53  Prec@0.9: 54.52  
+[EMA; current BERT; updates=5420]
+Final results:
+Mean IoU: 85.63
+Overall IoU: 86.17
+Prec@0.5: 96.06  Prec@0.6: 94.66  Prec@0.7: 90.72  Prec@0.8: 84.22  Prec@0.9: 45.01  
+--- Epoch: 15 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 87.07
+Overall IoU: 87.67
+Prec@0.5: 96.06  Prec@0.6: 95.36  Prec@0.7: 91.88  Prec@0.8: 85.85  Prec@0.9: 59.16  
+[EMA; current BERT; updates=5782]
+Final results:
+Mean IoU: 86.34
+Overall IoU: 86.88
+Prec@0.5: 96.29  Prec@0.6: 94.43  Prec@0.7: 90.95  Prec@0.8: 85.15  Prec@0.9: 51.97  
+--- Epoch: 16 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 86.73
+Overall IoU: 87.69
+Prec@0.5: 96.29  Prec@0.6: 95.13  Prec@0.7: 92.58  Prec@0.8: 85.85  Prec@0.9: 52.67  
+[EMA; current BERT; updates=6144]
+Final results:
+Mean IoU: 87.13
+Overall IoU: 87.46
+Prec@0.5: 96.52  Prec@0.6: 95.13  Prec@0.7: 91.42  Prec@0.8: 85.61  Prec@0.9: 59.16  
+--- Epoch: 17 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 88.33
+Overall IoU: 88.60
+Prec@0.5: 96.75  Prec@0.6: 95.36  Prec@0.7: 93.04  Prec@0.8: 87.01  Prec@0.9: 65.20  
+[EMA; current BERT; updates=6506]
+Final results:
+Mean IoU: 87.74
+Overall IoU: 88.03
+Prec@0.5: 96.52  Prec@0.6: 95.13  Prec@0.7: 91.88  Prec@0.8: 86.54  Prec@0.9: 60.79  
+--- Epoch: 18 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 87.63
+Overall IoU: 88.12
+Prec@0.5: 96.06  Prec@0.6: 94.90  Prec@0.7: 92.34  Prec@0.8: 87.01  Prec@0.9: 62.41  
+[EMA; current BERT; updates=6868]
+Final results:
+Mean IoU: 88.31
+Overall IoU: 88.45
+Prec@0.5: 96.52  Prec@0.6: 95.59  Prec@0.7: 93.04  Prec@0.8: 87.24  Prec@0.9: 63.11  
+--- Epoch: 19 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 88.80
+Overall IoU: 89.05
+Prec@0.5: 96.75  Prec@0.6: 95.82  Prec@0.7: 93.50  Prec@0.8: 88.63  Prec@0.9: 67.52  
+[EMA; current BERT; updates=7230]
+Final results:
+Mean IoU: 88.76
+Overall IoU: 88.88
+Prec@0.5: 96.52  Prec@0.6: 95.59  Prec@0.7: 93.50  Prec@0.8: 87.94  Prec@0.9: 67.05  
+--- Epoch: 20 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 88.98
+Overall IoU: 89.20
+Prec@0.5: 96.75  Prec@0.6: 95.59  Prec@0.7: 93.74  Prec@0.8: 88.86  Prec@0.9: 69.61  
+[EMA; current BERT; updates=7592]
+Final results:
+Mean IoU: 89.15
+Overall IoU: 89.20
+Prec@0.5: 96.52  Prec@0.6: 95.36  Prec@0.7: 93.50  Prec@0.8: 88.63  Prec@0.9: 70.07  
+--- Epoch: 21 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 89.64
+Overall IoU: 89.67
+Prec@0.5: 96.52  Prec@0.6: 96.52  Prec@0.7: 94.20  Prec@0.8: 90.49  Prec@0.9: 73.32  
+[EMA; current BERT; updates=7954]
+Final results:
+Mean IoU: 89.60
+Overall IoU: 89.57
+Prec@0.5: 96.75  Prec@0.6: 95.36  Prec@0.7: 93.74  Prec@0.8: 89.33  Prec@0.9: 72.85  
+--- Epoch: 22 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 89.54
+Overall IoU: 89.84
+Prec@0.5: 96.29  Prec@0.6: 96.06  Prec@0.7: 93.27  Prec@0.8: 89.33  Prec@0.9: 75.64  
+[EMA; current BERT; updates=8316]
+Final results:
+Mean IoU: 89.91
+Overall IoU: 89.89
+Prec@0.5: 96.75  Prec@0.6: 95.59  Prec@0.7: 93.97  Prec@0.8: 89.79  Prec@0.9: 76.10  
+--- Epoch: 23 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 90.26
+Overall IoU: 90.31
+Prec@0.5: 96.52  Prec@0.6: 96.06  Prec@0.7: 94.43  Prec@0.8: 90.72  Prec@0.9: 75.41  
+[EMA; current BERT; updates=8678]
+Final results:
+Mean IoU: 90.24
+Overall IoU: 90.18
+Prec@0.5: 96.75  Prec@0.6: 96.06  Prec@0.7: 93.97  Prec@0.8: 90.49  Prec@0.9: 77.26  
+--- Epoch: 24 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 90.28
+Overall IoU: 90.34
+Prec@0.5: 96.75  Prec@0.6: 96.06  Prec@0.7: 94.20  Prec@0.8: 90.26  Prec@0.9: 76.33  
+[EMA; current BERT; updates=9040]
+Final results:
+Mean IoU: 90.55
+Overall IoU: 90.49
+Prec@0.5: 96.75  Prec@0.6: 96.06  Prec@0.7: 93.97  Prec@0.8: 90.49  Prec@0.9: 78.65  
+--- Epoch: 25 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 90.41
+Overall IoU: 90.51
+Prec@0.5: 96.75  Prec@0.6: 95.59  Prec@0.7: 94.43  Prec@0.8: 91.18  Prec@0.9: 77.49  
+[EMA; current BERT; updates=9401]
+Final results:
+Mean IoU: 90.75
+Overall IoU: 90.68
+Prec@0.5: 96.75  Prec@0.6: 95.82  Prec@0.7: 94.20  Prec@0.8: 90.95  Prec@0.9: 80.05  
+--- Epoch: 26 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 90.58
+Overall IoU: 90.60
+Prec@0.5: 96.52  Prec@0.6: 96.06  Prec@0.7: 94.20  Prec@0.8: 90.95  Prec@0.9: 77.49  
+[EMA; current BERT; updates=9762]
+Final results:
+Mean IoU: 90.96
+Overall IoU: 90.89
+Prec@0.5: 96.75  Prec@0.6: 95.82  Prec@0.7: 94.20  Prec@0.8: 91.42  Prec@0.9: 79.58  
+--- Epoch: 27 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 90.80
+Overall IoU: 90.97
+Prec@0.5: 96.52  Prec@0.6: 96.06  Prec@0.7: 94.43  Prec@0.8: 91.18  Prec@0.9: 79.58  
+[EMA; current BERT; updates=10124]
+Final results:
+Mean IoU: 91.16
+Overall IoU: 91.09
+Prec@0.5: 96.75  Prec@0.6: 96.06  Prec@0.7: 94.43  Prec@0.8: 91.88  Prec@0.9: 80.51  
+--- Epoch: 28 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 91.23
+Overall IoU: 91.28
+Prec@0.5: 96.75  Prec@0.6: 95.59  Prec@0.7: 94.43  Prec@0.8: 91.88  Prec@0.9: 81.67  
+[EMA; current BERT; updates=10486]
+Final results:
+Mean IoU: 91.48
+Overall IoU: 91.36
+Prec@0.5: 96.75  Prec@0.6: 96.06  Prec@0.7: 94.43  Prec@0.8: 92.81  Prec@0.9: 80.97  
+--- Epoch: 29 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 91.15
+Overall IoU: 91.31
+Prec@0.5: 96.75  Prec@0.6: 96.06  Prec@0.7: 94.43  Prec@0.8: 92.81  Prec@0.9: 79.81  
+[EMA; current BERT; updates=10848]
+Final results:
+Mean IoU: 91.62
+Overall IoU: 91.49
+Prec@0.5: 96.52  Prec@0.6: 96.29  Prec@0.7: 94.43  Prec@0.8: 92.81  Prec@0.9: 81.90  
+--- Epoch: 30 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 91.53
+Overall IoU: 91.77
+Prec@0.5: 96.75  Prec@0.6: 96.06  Prec@0.7: 94.43  Prec@0.8: 92.81  Prec@0.9: 82.37  
+[EMA; current BERT; updates=11210]
+Final results:
+Mean IoU: 91.78
+Overall IoU: 91.66
+Prec@0.5: 96.52  Prec@0.6: 96.29  Prec@0.7: 94.43  Prec@0.8: 92.81  Prec@0.9: 83.29  
+--- Epoch: 31 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 91.60
+Overall IoU: 91.81
+Prec@0.5: 96.75  Prec@0.6: 95.59  Prec@0.7: 94.66  Prec@0.8: 92.81  Prec@0.9: 82.60  
+[EMA; current BERT; updates=11572]
+Final results:
+Mean IoU: 91.93
+Overall IoU: 91.83
+Prec@0.5: 96.52  Prec@0.6: 96.29  Prec@0.7: 94.43  Prec@0.8: 93.04  Prec@0.9: 83.76  
+--- Epoch: 32 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 91.86
+Overall IoU: 91.79
+Prec@0.5: 96.98  Prec@0.6: 95.82  Prec@0.7: 94.43  Prec@0.8: 92.34  Prec@0.9: 84.69  
+[EMA; current BERT; updates=11934]
+Final results:
+Mean IoU: 92.08
+Overall IoU: 91.98
+Prec@0.5: 96.75  Prec@0.6: 96.06  Prec@0.7: 94.43  Prec@0.8: 93.27  Prec@0.9: 84.45  
+--- Epoch: 33 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 91.87
+Overall IoU: 92.10
+Prec@0.5: 96.98  Prec@0.6: 95.82  Prec@0.7: 94.43  Prec@0.8: 92.81  Prec@0.9: 84.45  
+[EMA; current BERT; updates=12296]
+Final results:
+Mean IoU: 92.23
+Overall IoU: 92.12
+Prec@0.5: 96.75  Prec@0.6: 95.82  Prec@0.7: 94.43  Prec@0.8: 93.27  Prec@0.9: 85.61  
+--- Epoch: 34 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 91.96
+Overall IoU: 92.14
+Prec@0.5: 96.98  Prec@0.6: 95.59  Prec@0.7: 94.43  Prec@0.8: 93.27  Prec@0.9: 84.45  
+[EMA; current BERT; updates=12658]
+Final results:
+Mean IoU: 92.37
+Overall IoU: 92.24
+Prec@0.5: 96.75  Prec@0.6: 96.06  Prec@0.7: 94.43  Prec@0.8: 93.74  Prec@0.9: 85.38  
+--- Epoch: 35 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 92.05
+Overall IoU: 92.31
+Prec@0.5: 96.52  Prec@0.6: 95.59  Prec@0.7: 94.43  Prec@0.8: 93.50  Prec@0.9: 82.37  
+[EMA; current BERT; updates=13020]
+Final results:
+Mean IoU: 92.47
+Overall IoU: 92.37
+Prec@0.5: 96.75  Prec@0.6: 96.06  Prec@0.7: 94.43  Prec@0.8: 93.97  Prec@0.9: 86.08  
+--- Epoch: 36 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 92.35
+Overall IoU: 92.29
+Prec@0.5: 96.98  Prec@0.6: 95.59  Prec@0.7: 94.66  Prec@0.8: 92.81  Prec@0.9: 85.85  
+[EMA; current BERT; updates=13382]
+Final results:
+Mean IoU: 92.63
+Overall IoU: 92.50
+Prec@0.5: 96.98  Prec@0.6: 96.06  Prec@0.7: 94.66  Prec@0.8: 93.97  Prec@0.9: 86.08  
+--- Epoch: 37 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 92.41
+Overall IoU: 92.48
+Prec@0.5: 96.98  Prec@0.6: 95.59  Prec@0.7: 94.66  Prec@0.8: 93.27  Prec@0.9: 85.61  
+[EMA; current BERT; updates=13744]
+Final results:
+Mean IoU: 92.74
+Overall IoU: 92.58
+Prec@0.5: 96.98  Prec@0.6: 96.06  Prec@0.7: 94.66  Prec@0.8: 93.97  Prec@0.9: 87.01  
+--- Epoch: 38 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 92.53
+Overall IoU: 92.60
+Prec@0.5: 96.75  Prec@0.6: 95.82  Prec@0.7: 94.66  Prec@0.8: 93.97  Prec@0.9: 85.15  
+[EMA; current BERT; updates=14106]
+Final results:
+Mean IoU: 92.81
+Overall IoU: 92.71
+Prec@0.5: 96.98  Prec@0.6: 96.06  Prec@0.7: 94.66  Prec@0.8: 93.97  Prec@0.9: 86.54  
+--- Epoch: 39 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 92.57
+Overall IoU: 92.74
+Prec@0.5: 97.22  Prec@0.6: 95.59  Prec@0.7: 94.66  Prec@0.8: 93.97  Prec@0.9: 86.08  
+[EMA; current BERT; updates=14468]
+Final results:
+Mean IoU: 92.87
+Overall IoU: 92.79
+Prec@0.5: 97.22  Prec@0.6: 95.82  Prec@0.7: 94.66  Prec@0.8: 93.97  Prec@0.9: 87.47  
+--- Epoch: 40 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 92.49
+Overall IoU: 92.62
+Prec@0.5: 96.98  Prec@0.6: 95.82  Prec@0.7: 94.43  Prec@0.8: 93.50  Prec@0.9: 85.38  
+[EMA; current BERT; updates=14829]
+Final results:
+Mean IoU: 92.95
+Overall IoU: 92.88
+Prec@0.5: 97.45  Prec@0.6: 95.82  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 87.70  
+--- Epoch: 41 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 92.53
+Overall IoU: 92.78
+Prec@0.5: 97.45  Prec@0.6: 95.82  Prec@0.7: 94.66  Prec@0.8: 93.04  Prec@0.9: 84.92  
+[EMA; current BERT; updates=15191]
+Final results:
+Mean IoU: 93.04
+Overall IoU: 93.02
+Prec@0.5: 97.68  Prec@0.6: 95.82  Prec@0.7: 94.66  Prec@0.8: 94.20  Prec@0.9: 87.47  
+--- Epoch: 42 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 92.99
+Overall IoU: 93.02
+Prec@0.5: 97.45  Prec@0.6: 96.29  Prec@0.7: 94.66  Prec@0.8: 93.27  Prec@0.9: 87.01  
+[EMA; current BERT; updates=15553]
+Final results:
+Mean IoU: 93.10
+Overall IoU: 93.08
+Prec@0.5: 97.45  Prec@0.6: 95.82  Prec@0.7: 94.66  Prec@0.8: 93.97  Prec@0.9: 87.94  
+--- Epoch: 43 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 92.85
+Overall IoU: 92.96
+Prec@0.5: 97.45  Prec@0.6: 96.29  Prec@0.7: 94.43  Prec@0.8: 93.27  Prec@0.9: 86.54  
+[EMA; current BERT; updates=15913]
+Final results:
+Mean IoU: 93.11
+Overall IoU: 93.10
+Prec@0.5: 97.68  Prec@0.6: 96.06  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 88.17  
+--- Epoch: 44 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 93.05
+Overall IoU: 92.97
+Prec@0.5: 97.68  Prec@0.6: 96.29  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 87.01  
+[EMA; current BERT; updates=16275]
+Final results:
+Mean IoU: 93.21
+Overall IoU: 93.16
+Prec@0.5: 97.91  Prec@0.6: 96.06  Prec@0.7: 94.66  Prec@0.8: 93.50  Prec@0.9: 88.17  
+--- Epoch: 45 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 93.04
+Overall IoU: 93.09
+Prec@0.5: 97.45  Prec@0.6: 96.06  Prec@0.7: 94.43  Prec@0.8: 93.27  Prec@0.9: 87.24  
+[EMA; current BERT; updates=16637]
+Final results:
+Mean IoU: 93.24
+Overall IoU: 93.20
+Prec@0.5: 97.68  Prec@0.6: 96.29  Prec@0.7: 94.66  Prec@0.8: 93.50  Prec@0.9: 87.70  
+--- Epoch: 46 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 93.26
+Overall IoU: 93.08
+Prec@0.5: 97.68  Prec@0.6: 96.29  Prec@0.7: 94.43  Prec@0.8: 93.97  Prec@0.9: 87.01  
+[EMA; current BERT; updates=16999]
+Final results:
+Mean IoU: 93.33
+Overall IoU: 93.28
+Prec@0.5: 97.68  Prec@0.6: 96.29  Prec@0.7: 94.66  Prec@0.8: 93.50  Prec@0.9: 87.47  
+--- Epoch: 47 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 93.17
+Overall IoU: 93.10
+Prec@0.5: 97.22  Prec@0.6: 96.06  Prec@0.7: 94.43  Prec@0.8: 93.27  Prec@0.9: 86.77  
+[EMA; current BERT; updates=17361]
+Final results:
+Mean IoU: 93.37
+Overall IoU: 93.30
+Prec@0.5: 97.68  Prec@0.6: 96.29  Prec@0.7: 94.43  Prec@0.8: 93.74  Prec@0.9: 87.47  
+--- Epoch: 48 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 93.32
+Overall IoU: 93.34
+Prec@0.5: 97.22  Prec@0.6: 96.06  Prec@0.7: 94.20  Prec@0.8: 93.27  Prec@0.9: 87.70  
+[EMA; current BERT; updates=17723]
+Final results:
+Mean IoU: 93.43
+Overall IoU: 93.36
+Prec@0.5: 97.68  Prec@0.6: 96.29  Prec@0.7: 94.43  Prec@0.8: 93.74  Prec@0.9: 87.70  
+--- Epoch: 49 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 93.39
+Overall IoU: 93.34
+Prec@0.5: 97.68  Prec@0.6: 96.06  Prec@0.7: 94.43  Prec@0.8: 93.04  Prec@0.9: 87.47  
+[EMA; current BERT; updates=18085]
+Final results:
+Mean IoU: 93.49
+Overall IoU: 93.41
+Prec@0.5: 97.68  Prec@0.6: 96.29  Prec@0.7: 94.43  Prec@0.8: 93.74  Prec@0.9: 87.94  
+--- Epoch: 50 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 93.41
+Overall IoU: 93.40
+Prec@0.5: 97.68  Prec@0.6: 95.82  Prec@0.7: 94.43  Prec@0.8: 93.74  Prec@0.9: 87.24  
+[EMA; current BERT; updates=18447]
+Final results:
+Mean IoU: 93.55
+Overall IoU: 93.46
+Prec@0.5: 97.68  Prec@0.6: 96.29  Prec@0.7: 94.43  Prec@0.8: 93.97  Prec@0.9: 87.94  
+--- Epoch: 51 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 93.41
+Overall IoU: 93.51
+Prec@0.5: 97.68  Prec@0.6: 96.06  Prec@0.7: 94.43  Prec@0.8: 93.50  Prec@0.9: 87.70  
+[EMA; current BERT; updates=18809]
+Final results:
+Mean IoU: 93.58
+Overall IoU: 93.52
+Prec@0.5: 97.91  Prec@0.6: 96.06  Prec@0.7: 94.43  Prec@0.8: 93.97  Prec@0.9: 87.94  
+--- Epoch: 52 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 93.33
+Overall IoU: 93.36
+Prec@0.5: 97.68  Prec@0.6: 95.82  Prec@0.7: 94.66  Prec@0.8: 93.04  Prec@0.9: 86.54  
+[EMA; current BERT; updates=19171]
+Final results:
+Mean IoU: 93.62
+Overall IoU: 93.56
+Prec@0.5: 97.91  Prec@0.6: 96.06  Prec@0.7: 94.43  Prec@0.8: 93.74  Prec@0.9: 87.94  
+--- Epoch: 53 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 93.37
+Overall IoU: 93.48
+Prec@0.5: 97.68  Prec@0.6: 96.06  Prec@0.7: 94.43  Prec@0.8: 93.50  Prec@0.9: 86.31  
+[EMA; current BERT; updates=19533]
+Final results:
+Mean IoU: 93.64
+Overall IoU: 93.59
+Prec@0.5: 97.91  Prec@0.6: 96.29  Prec@0.7: 94.43  Prec@0.8: 93.97  Prec@0.9: 87.70  
+--- Epoch: 54 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 93.56
+Overall IoU: 93.72
+Prec@0.5: 97.91  Prec@0.6: 96.75  Prec@0.7: 94.43  Prec@0.8: 93.04  Prec@0.9: 86.77  
+[EMA; current BERT; updates=19895]
+Final results:
+Mean IoU: 93.63
+Overall IoU: 93.68
+Prec@0.5: 97.91  Prec@0.6: 96.52  Prec@0.7: 94.43  Prec@0.8: 93.50  Prec@0.9: 86.77  
+--- Epoch: 55 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 93.63
+Overall IoU: 93.69
+Prec@0.5: 97.91  Prec@0.6: 96.29  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 87.47  
+[EMA; current BERT; updates=20257]
+Final results:
+Mean IoU: 93.70
+Overall IoU: 93.72
+Prec@0.5: 97.91  Prec@0.6: 96.52  Prec@0.7: 94.43  Prec@0.8: 93.74  Prec@0.9: 87.24  
+--- Epoch: 56 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 93.72
+Overall IoU: 93.73
+Prec@0.5: 97.91  Prec@0.6: 96.52  Prec@0.7: 94.43  Prec@0.8: 93.74  Prec@0.9: 87.47  
+[EMA; current BERT; updates=20619]
+Final results:
+Mean IoU: 93.73
+Overall IoU: 93.75
+Prec@0.5: 97.91  Prec@0.6: 96.52  Prec@0.7: 94.43  Prec@0.8: 93.74  Prec@0.9: 87.24  
+--- Epoch: 57 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 93.66
+Overall IoU: 93.75
+Prec@0.5: 97.45  Prec@0.6: 96.29  Prec@0.7: 94.43  Prec@0.8: 93.74  Prec@0.9: 87.94  
+[EMA; current BERT; updates=20981]
+Final results:
+Mean IoU: 93.75
+Overall IoU: 93.79
+Prec@0.5: 97.91  Prec@0.6: 96.52  Prec@0.7: 94.43  Prec@0.8: 93.74  Prec@0.9: 87.24  
+--- Epoch: 58 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 93.68
+Overall IoU: 93.80
+Prec@0.5: 97.68  Prec@0.6: 96.52  Prec@0.7: 94.43  Prec@0.8: 93.97  Prec@0.9: 87.70  
+[EMA; current BERT; updates=21343]
+Final results:
+Mean IoU: 93.77
+Overall IoU: 93.82
+Prec@0.5: 97.68  Prec@0.6: 96.52  Prec@0.7: 94.43  Prec@0.8: 93.74  Prec@0.9: 87.47  
+--- Epoch: 59 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 93.81
+Overall IoU: 93.93
+Prec@0.5: 97.68  Prec@0.6: 96.52  Prec@0.7: 94.66  Prec@0.8: 93.97  Prec@0.9: 88.40  
+[EMA; current BERT; updates=21705]
+Final results:
+Mean IoU: 93.83
+Overall IoU: 93.88
+Prec@0.5: 97.68  Prec@0.6: 96.52  Prec@0.7: 94.43  Prec@0.8: 93.74  Prec@0.9: 87.70  
+--- Epoch: 60 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 93.86
+Overall IoU: 93.92
+Prec@0.5: 97.68  Prec@0.6: 96.52  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 88.17  
+[EMA; current BERT; updates=22067]
+Final results:
+Mean IoU: 93.84
+Overall IoU: 93.90
+Prec@0.5: 97.68  Prec@0.6: 96.52  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 87.47  
+--- Epoch: 61 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 93.84
+Overall IoU: 93.94
+Prec@0.5: 97.68  Prec@0.6: 96.52  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 87.70  
+[EMA; current BERT; updates=22429]
+Final results:
+Mean IoU: 93.85
+Overall IoU: 93.93
+Prec@0.5: 97.68  Prec@0.6: 96.52  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 87.47  
+--- Epoch: 62 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 93.85
+Overall IoU: 93.95
+Prec@0.5: 97.91  Prec@0.6: 96.52  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 88.40  
+[EMA; current BERT; updates=22791]
+Final results:
+Mean IoU: 93.86
+Overall IoU: 93.95
+Prec@0.5: 97.68  Prec@0.6: 96.52  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 87.70  
+--- Epoch: 63 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 93.89
+Overall IoU: 93.99
+Prec@0.5: 97.68  Prec@0.6: 96.52  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 88.40  
+[EMA; current BERT; updates=23153]
+Final results:
+Mean IoU: 93.88
+Overall IoU: 93.97
+Prec@0.5: 97.68  Prec@0.6: 96.52  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 88.17  
+--- Epoch: 64 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 93.83
+Overall IoU: 93.87
+Prec@0.5: 97.68  Prec@0.6: 96.52  Prec@0.7: 94.43  Prec@0.8: 93.50  Prec@0.9: 87.94  
+[EMA; current BERT; updates=23515]
+Final results:
+Mean IoU: 93.91
+Overall IoU: 93.98
+Prec@0.5: 97.91  Prec@0.6: 96.52  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 88.40  
+--- Epoch: 65 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 93.96
+Overall IoU: 94.01
+Prec@0.5: 97.91  Prec@0.6: 96.52  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 87.94  
+[EMA; current BERT; updates=23877]
+Final results:
+Mean IoU: 93.95
+Overall IoU: 94.00
+Prec@0.5: 97.91  Prec@0.6: 96.52  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 88.63  
+--- Epoch: 66 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 93.91
+Overall IoU: 94.00
+Prec@0.5: 97.68  Prec@0.6: 96.52  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 87.47  
+[EMA; current BERT; updates=24239]
+Final results:
+Mean IoU: 93.96
+Overall IoU: 94.01
+Prec@0.5: 98.14  Prec@0.6: 96.52  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 88.40  
+--- Epoch: 67 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 94.04
+Overall IoU: 94.07
+Prec@0.5: 97.91  Prec@0.6: 96.52  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 88.86  
+[EMA; current BERT; updates=24601]
+Final results:
+Mean IoU: 93.99
+Overall IoU: 94.04
+Prec@0.5: 98.14  Prec@0.6: 96.52  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 89.33  
+--- Epoch: 68 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 94.05
+Overall IoU: 94.10
+Prec@0.5: 98.14  Prec@0.6: 96.52  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 89.10  
+[EMA; current BERT; updates=24963]
+Final results:
+Mean IoU: 94.02
+Overall IoU: 94.07
+Prec@0.5: 98.14  Prec@0.6: 96.52  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 89.10  
+--- Epoch: 69 ---
+[Raw; current BERT]
+Final results:
+Mean IoU: 94.02
+Overall IoU: 94.10
+Prec@0.5: 98.14  Prec@0.6: 96.52  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 89.10  
+[EMA; current BERT; updates=25325]
+Final results:
+Mean IoU: 94.04
+Overall IoU: 94.08
+Prec@0.5: 98.14  Prec@0.6: 96.52  Prec@0.7: 94.66  Prec@0.8: 93.74  Prec@0.9: 89.10  
